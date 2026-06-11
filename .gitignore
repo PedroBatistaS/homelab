@@ -1,0 +1,23 @@
+# Secrets — never commit
+.env
+*.pem
+*.key
+*.crt
+*.p12
+*token*
+!*.example
+
+# Service data (databases, configs with credentials, vaults)
+data/
+
+# Backups
+backups/
+*.tar.gz
+*.sql
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
